@@ -103,6 +103,7 @@ Les formules nommées « invariant », les constantes physiques et les résultat
 
 ### Familles à intégrer prudemment à la mémoire
 
+- **NIKL — Non Intrusive Knowledge’s Load :** principe proposé par le propriétaire pour réduire la charge de connaissances imposée tout en augmentant la qualité prédictive. Les proxies logiciels (tokens, répétitions, contenu non sollicité) doivent être évalués avec des retours réels; ils ne mesurent pas directement la charge cognitive.
 - **Fibonacci :** la suite et le nombre d’or apparaissent dans des notes et algorithmes de l’écosystème. Un usage possible est d’élargir par paliers la recherche ou l’intervalle de révision; mesurer ce choix contre des stratégies de base au lieu d’en faire une loi de classement.
 - **Bernoulli :** distinguer la variable de Bernoulli (feedback binaire), l’équation des fluides et les nombres de Bernoulli. Le premier peut calibrer l’utilité observée des récupérations; les deux autres servent surtout à reconnaître, typer ou vérifier des contenus scientifiques.
 - **Kaluza–Klein :** des fichiers de projet évoquent la géométrie/métrique en dimension supplémentaire. Conserver comme théorie et convention documentée; ce n’est pas une preuve de géométrie mesurée de la mémoire.

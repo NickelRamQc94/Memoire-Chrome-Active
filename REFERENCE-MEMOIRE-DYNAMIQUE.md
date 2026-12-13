@@ -2,6 +2,48 @@
 
 **Statut :** proposition d’architecture, pas comportement déjà déployé. Les points implémentés aujourd’hui sont explicitement séparés ci-dessous.
 
+## 0. Principe NIKL — Non Intrusive Knowledge’s Load
+
+**NIKL est ici le principe de conception nommé par le propriétaire**, pas un résultat établi ni une mesure clinique. Son objectif logiciel : fournir le minimum de connaissances nécessaire pour améliorer une prédiction ou une réponse, sans imposer des associations inutiles ni masquer leurs incertitudes.
+
+Pour un ensemble de souvenirs `A` et une requête `q`, définir des mesures normalisées dans `[0,1]` :
+
+- `G(A|q)` : gain prédictif mesuré contre une référence sans mémoire;
+- `R(A|q)` : pertinence pour la requête;
+- `C(A|q)` : couverture complémentaire des aspects nécessaires;
+- `K(A|q)` : charge de connaissance, dont les tokens/contextes présentés;
+- `I(A|q)` : intrusion (contenu non demandé, interruption ou usage de contexte sensible non nécessaire);
+- `D(A)` : redondance entre souvenirs.
+
+Une fonction de sélection candidate :
+
+\[
+J(A|q)=w_G G+w_R R+w_C C-w_K K-w_I I-w_D D,
+\quad w_j\ge0.
+\]
+
+Tous les termes doivent être normalisés avant pondération; les poids sont des paramètres à apprendre/valider, pas des constantes. Le critère NIKL est de **minimiser charge et intrusion sous contrainte d’utilité** :
+
+\[
+A^*=\arg\min_A\bigl(w_KK+w_II+w_DD\bigr)
+\quad\text{sous}\quad
+G(A|q)\ge G_{\min},\; R(A|q)\ge R_{\min},\; tokens(A)\le B.
+\]
+
+Si aucun ensemble ne satisfait les contraintes, répondre avec ce qui est établi, signaler le manque et demander une précision plutôt que remplir l’espace par des rapprochements fragiles. Un « lien de concepts » doit apporter un gain prédictif mesurable ou rester explicitement une hypothèse.
+
+Une passerelle entre deux concepts `a,b` peut être classée par :
+
+\[
+L(a,b|q)=v_S S+v_C C_a+v_P P+v_N N-v_X X-v_U U,
+\]
+
+où `S` mesure la similarité de structure, `C_a` la compatibilité causale, `P` le gain prédictif validé, `N` la nouveauté, `X` les contradictions et `U` l’absence de preuve/source. Les composantes doivent être calibrées et chaque arête garder ses sources. La proximité de mots seule n’est pas une liaison suffisante.
+
+**Garde-fou :** `K` est un proxy logiciel (tokens, longueur, répétition), pas une mesure directe de la charge cognitive humaine. Ajuster le mode proactif à la demande explicite de l’utilisateur, conserver le contrôle sur la mémoire persistante et permettre d’inspecter/corriger les souvenirs.
+
+**Exemple tiré du PDF fourni :** les notions de résistance osseuse, force, pression au sol, cinétique, tension et stratégie peuvent former un graphe de concepts. Une chaîne physique à tester serait `force → pression (F/A) → charge d’appui → stabilité`; « Ancre et Marteau » reste une description tactique tant qu’aucune mesure ne relie ces rôles aux vecteurs, au temps et au déplacement. La capture formule des questions, mais ne donne pas les données nécessaires pour calculer ces valeurs. Le modèle doit donc présenter le pont comme hypothèse, puis demander ou retrouver des mesures.
+
 ## 1. Ce qui existe dans le code examiné
 
 `acm_bridge.py` construit localement un index d’URL avec postings lexicaux, utilise un classement BM25-like et ajoute des bonus exact/prefixe/domaine. `acm_moexiz_retroact.py` extrait et déduplique les URL, calcule des poids heuristiques à partir de mots-clés, sauvegarde un SHA-256 et compare deux ensembles de liens. Ces mécanismes classent des sources; ils ne mesurent pas la vérité, la qualité scientifique ou l’utilité personnelle d’un souvenir.
@@ -141,23 +183,26 @@ Exemple attendu : `0.1 + 0.2 → 0.3000000000000000000000000` (25 chiffres aprè
 
 ```text
 Entrée : requête q, budget de contexte B tokens, instant t
-1. Normaliser q; produire termes et représentation sémantique.
+1. Charger la référence prédictive sans mémoire calibrée hors ligne et l’objectif demandé.
 2. Retrouver les candidats exacts, puis lexicaux et sémantiques via des index séparés.
 3. Dédupliquer par identifiant/version; garder source, commit, date et statut.
-4. Calculer L, F, I, P, C et S pour chaque candidat.
-5. Si nécessaire, élargir les requêtes et fragments sous les bornes M et B.
-6. Signaler les contradictions et valeurs périmées; ne pas les moyenner silencieusement.
-7. Choisir les résultats complémentaires, puis sélectionner sous contrainte Σ tokens(i) ≤ B,
+4. Générer des liaisons candidates par structure/causalité, pas seulement par mots proches.
+5. Calculer les gains, coûts NIKL et les contradictions avec provenance.
+6. Si le gain estimé est insuffisant, élargir requête/fragments sous les bornes M et B.
+7. Signaler les contradictions et valeurs périmées; ne pas les moyenner silencieusement.
+8. Choisir les résultats complémentaires, puis sélectionner sous contrainte Σ tokens(i) ≤ B,
    en maintenant une diversité minimale des sources et des sujets.
-8. Retourner les éléments avec provenance et statut; écrire une nouvelle note
+9. Retourner les éléments avec provenance et statut; écrire une nouvelle note
    seulement après validation, sans écraser l’historique.
+10. Mesurer ensuite le gain prédictif et le coût réel; arrêter l’expansion quand
+    le gain marginal est inférieur à son coût NIKL.
 ```
 
 Cette sélection est une heuristique sous budget, pas une garantie d’optimalité. Pour réduire le coût, utiliser d’abord un filtre lexical/exact peu coûteux, calculer les caractéristiques sémantiques seulement sur les meilleurs candidats, et invalider le cache quand l’empreinte de l’index ou la version de configuration change.
 
 ## 6. Mesures pour régler les paramètres
 
-Conserver un jeu de requêtes et réponses attendues, puis comparer les versions avec `precision@k`, `recall@k`, taux de source/commit manquant, taux de contradiction non signalée, fraîcheur, coût en tokens et latence p50/p95. Ajuster les poids sur un jeu de validation séparé; geler les valeurs choisies avant l’évaluation finale. Un résultat classé haut n’est pas automatiquement un fait vérifié.
+Conserver un jeu de requêtes et réponses attendues, puis comparer les versions avec `precision@k`, `recall@k`, gain prédictif face à la référence sans mémoire, taux de source/commit manquant, taux de contradiction non signalée, fraîcheur, coût en tokens et latence p50/p95. Mesurer aussi les retours « utile / superflu / trop intrusif » sans les interpréter comme des votes de vérité. Ajuster les poids sur un jeu de validation séparé; geler les valeurs choisies avant l’évaluation finale. Un résultat classé haut n’est pas automatiquement un fait vérifié.
 
 ## 7. Contrats indispensables
 

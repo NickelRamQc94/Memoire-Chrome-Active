@@ -102,3 +102,23 @@ Une écriture courante est `ds²=g_μν dx^μ dx^ν + φ²(dy+κA_μdx^μ)²`. T
 ### Précision décimale
 
 Si l’utilisateur demande 25 chiffres après la virgule, utiliser des décimaux/rationnels exacts lorsque possible, une précision interne avec chiffres de garde et un arrondi d’affichage documenté (par défaut proposé : `ROUND_HALF_EVEN`). Entrer un décimal depuis sa chaîne, pas depuis un `float`. Garder séparés : précision numérique, précision de mesure et précision d’affichage. Pour les opérations courantes de recherche/rang, ne pas payer le coût de 25 décimales sans gain démontré.
+
+## 9. NIKL — garde-fous de charge et d’inférence
+
+Traiter `Non Intrusive Knowledge’s Load` comme le nom d’un objectif logiciel fourni par le propriétaire. Toute mesure de charge doit indiquer son proxy et sa limite : longueur/token-budget et répétition sont mesurables; la charge cognitive réelle exige un retour utilisateur et ne peut pas être déduite des tokens seuls.
+
+Pour chaque lien inter-domaines proposé, conserver au minimum :
+
+```text
+source_A, source_B, type_de_lien, justification, statut,
+unités/échelles, prédiction_testable, résultat_de_validation
+```
+
+Invariants NIKL à tester :
+
+1. Aucun lien n’est promu au rang de fait sans source et statut explicites.
+2. Les rapprochements incertains sont marqués `hypothesis`; les désaccords restent visibles.
+3. La réponse respecte le budget de contexte et supprime les répétitions non utiles.
+4. Une expansion s’arrête quand son gain prédictif marginal ne compense plus son coût.
+5. La persistance ou l’usage de contexte sensible respecte le contrôle et le périmètre accordés par l’utilisateur.
+6. Les scores de charge/intrusion restent des indicateurs de conception jusqu’à leur calibration par des tâches et retours mesurés.

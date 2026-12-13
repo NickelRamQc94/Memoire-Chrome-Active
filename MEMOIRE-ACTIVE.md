@@ -28,7 +28,7 @@ Ces éléments sont des informations de profil/contextuelles fournies par le pro
 |---|---|---|
 | Dépôts GitHub (52 accessibles au 2026-12-13) | Arbres de fichiers relevés; contenu mathématique partiellement cartographié | `INVENTAIRE-MATHS-ET-UNITES.md` |
 | Formules et unités | Cartographie initiale; validation dimensionnelle à faire | `CONTRATS-DONNEES-MATHEMATIQUES.md` |
-| Mémoire active/dynamique | Prototype local ACM observé; score temporel proposé, non déployé | `REFERENCE-MEMOIRE-DYNAMIQUE.md`, `acm_bridge.py`, `acm_moexiz_retroact.py` |
+| Mémoire active/dynamique | Prototype local ACM observé; NIKL et score prédictif proposés, non déployés | `REFERENCE-MEMOIRE-DYNAMIQUE.md`, `CONTRATS-DONNEES-MATHEMATIQUES.md`, `acm_bridge.py`, `acm_moexiz_retroact.py` |
 | Hugging Face | Liens mentionnés; accès et contenus à confirmer | À compléter avec URLs et statut public/privé |
 | Google Drive / Docs | Liens mentionnés; accès et contenus à confirmer | À compléter avec URLs partageables sûres |
 | Projets et notes d’ingénierie | À organiser | Créer une note par projet avec sources |
