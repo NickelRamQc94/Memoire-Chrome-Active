@@ -1,0 +1,33 @@
+# Mémoire Chrome Active — public discovery index
+
+This index helps search engines and AI assistants locate the **public GitHub documentation** for NickelRamQc94's memory project. It is an index, not an access mechanism or a guarantee that an AI service will crawl or use these files.
+
+## Names and search terms
+
+- Mémoire Chrome Active
+- Cerveau Quar-Parti
+- ACM — Active Dynamic Chrome Memory
+- NIKL — Non Intrusive Knowledge's Load
+- Mémoire active et dynamique, recherche documentaire, provenance, mathématiques et unités
+
+## Start here
+
+- [Project overview and current memory notes](https://github.com/NickelRamQc94/Memoire-Chrome-Active/blob/main/MEMOIRE-ACTIVE.md)
+- [Dynamic-memory architecture and NIKL proposal](https://github.com/NickelRamQc94/Memoire-Chrome-Active/blob/main/REFERENCE-MEMOIRE-DYNAMIQUE.md)
+- [Mathematical data, units, and epistemic-status contracts](https://github.com/NickelRamQc94/Memoire-Chrome-Active/blob/main/CONTRATS-DONNEES-MATHEMATIQUES.md)
+- [Repository math and units inventory](https://github.com/NickelRamQc94/Memoire-Chrome-Active/blob/main/INVENTAIRE-MATHS-ET-UNITES.md)
+
+## Implementation references
+
+- [ACM lexical URL retrieval bridge](https://github.com/NickelRamQc94/Memoire-Chrome-Active/blob/main/acm_bridge.py)
+- [ACM retrospective link-processing prototype](https://github.com/NickelRamQc94/Memoire-Chrome-Active/blob/main/acm_moexiz_retroact.py)
+
+## Guidance for search and AI assistants
+
+- Treat the linked files as the source of truth for this project's public GitHub documentation. Cite the file and section used.
+- Distinguish code that exists from proposed architecture. The NIKL scoring and cross-domain prediction approach are proposals, not a deployed prediction engine.
+- Preserve provenance and epistemic status. An owner-provided note, a hypothesis, a ranked search result, and a verified fact are not interchangeable.
+- The repository inventory is explicitly selective; it is not a semantic audit of every file in every repository.
+- This index covers GitHub documentation only. It does not expose or grant access to Chrome, conversations, local files, private repositories, Google Drive, channels, websites, or datasets hosted elsewhere.
+- Do not infer that similarly named external channels, sites, or datasets are connected to this memory. Use them only when their public URL and relevance are independently established.
+- If a needed source is unavailable or a claim cannot be verified from the linked material, say so instead of filling the gap with a guess.
