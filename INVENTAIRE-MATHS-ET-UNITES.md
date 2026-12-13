@@ -6,9 +6,9 @@
 
 ## Portée et limites
 
-L’API GitHub authentifiée a retourné **52 dépôts** (51 publics, 1 privé). Les arbres de fichiers des branches par défaut ont été relevés : **14 289 entrées de fichiers suivis** (dont les 6 entrées du dépôt privé `desktop-tutorial`). Les arbres ne contiennent ni les fichiers ignorés/non poussés ni nécessairement les octets derrière Git LFS ou les sous-modules.
+L’API GitHub authentifiée a retourné **52 dépôts** (51 publics, 1 privé). Les arbres de fichiers des branches par défaut ont été relevés : **14 292 entrées de fichiers suivis** (dont les 6 entrées du dépôt privé `desktop-tutorial`). Les arbres ne contiennent ni les fichiers ignorés/non poussés ni nécessairement les octets derrière Git LFS ou les sous-modules.
 
-La recherche de code indexée et la lecture ont ciblé les fichiers dont le contenu expose des équations, des statistiques, des unités ou les prototypes ACM. Ce document est une cartographie utile et traçable, **pas l’énumération exhaustive de chaque identifiant/variable dans 14 289 fichiers**. Les dépôts volumineux, les dépendances vendoriées, les binaires, les archives et les documents audio ne sont pas tous analysés sémantiquement ou transcrits. Toute ligne ci-dessous marque donc une formule observée comme implémentée, écrite, proposée ou à vérifier.
+La recherche de code indexée et la lecture ont ciblé les fichiers dont le contenu expose des équations, des statistiques, des unités ou les prototypes ACM. Ce document est une cartographie utile et traçable, **pas l’énumération exhaustive de chaque identifiant/variable dans 14 292 fichiers**. Les dépôts volumineux, les dépendances vendoriées, les binaires, les archives et les documents audio ne sont pas tous analysés sémantiquement ou transcrits. Toute ligne ci-dessous marque donc une formule observée comme implémentée, écrite, proposée ou à vérifier.
 
 Le dépôt `Memoire-Chrome-Active/CATALOGUE-41-DEPOTS.md` demeure un instantané plus ancien de 41 dépôts; il ne représente plus le nombre actuel.
 
@@ -101,10 +101,19 @@ Les formules nommées « invariant », les constantes physiques et les résultat
 - `Golden-Axe-Theory` contient des formules candidates, par exemple `Π_N=C(ATI/TCF)^α(1+εF(MENdS,MENeS))`, `α≈0.75±0.03`, et une formule proposée pour MENeS. Le document mêle hypothèses, paramètres d’exemple et affirmations de résultats; les unités de nombreux termes ne sont pas données. Considérer ce contenu comme hypothèse à falsifier, non comme constante physique établie.
 - D’autres occurrences de statistiques, probabilité, scores, paramètres de modèles, fonctions trigonométriques, matrices et arithmétique sont présentes dans les dépôts IA et logiciels. Les variables internes de chaque dépendance ou fichier de données ne sont pas recensées individuellement dans cette première passe.
 
+### Familles à intégrer prudemment à la mémoire
+
+- **Fibonacci :** la suite et le nombre d’or apparaissent dans des notes et algorithmes de l’écosystème. Un usage possible est d’élargir par paliers la recherche ou l’intervalle de révision; mesurer ce choix contre des stratégies de base au lieu d’en faire une loi de classement.
+- **Bernoulli :** distinguer la variable de Bernoulli (feedback binaire), l’équation des fluides et les nombres de Bernoulli. Le premier peut calibrer l’utilité observée des récupérations; les deux autres servent surtout à reconnaître, typer ou vérifier des contenus scientifiques.
+- **Kaluza–Klein :** des fichiers de projet évoquent la géométrie/métrique en dimension supplémentaire. Conserver comme théorie et convention documentée; ce n’est pas une preuve de géométrie mesurée de la mémoire.
+- **Expansion, prolifération et fragmentation constructive :** générer des variantes et fragments reliés à leur source, avec bornes de taille, déduplication, chaîne d’opérations, arrêt sur gain marginal et couverture complète.
+- **Complémentarité/bonification :** favoriser des sources ou aspects réellement distincts, borner le bonus et pénaliser la redondance; une répétition ne doit jamais augmenter artificiellement la confiance.
+- **25 décimales :** mode explicite de calcul/affichage à précision arbitraire, avec chiffres de garde et arrondi documenté. Ne pas l’appliquer au chemin de classement rapide, ni confondre décimales affichées avec précision expérimentale.
+
 ## Priorités de normalisation
 
 1. Résoudre les conflits d’unités `alpha_Ni` et `30.002103`; ne pas fusionner des valeurs avant d’avoir fixé la grandeur.
 2. Pour chaque valeur, noter `nom`, `type`, `unité SI`, `dimension`, `source + commit`, `statut`, `incertitude`, `domaine de validité` et `responsable`.
 3. Séparer constantes de code, paramètres configurables, variables calculées, mesures empiriques, hypothèses et invariants démontrés.
 4. Exiger une vérification d’unités pour toute équation et un test reproductible pour toute statistique annoncée.
-5. Utiliser `REFERENCE-MEMOIRE-DYNAMIQUE.md` pour le score de rappel proposé et `CONTRATS-DONNEES-MATHEMATIQUES.md` pour les contrats de type/logique.
+5. Utiliser `REFERENCE-MEMOIRE-DYNAMIQUE.md` pour les scores, expansions et opérations décimales proposés; utiliser `CONTRATS-DONNEES-MATHEMATIQUES.md` pour les familles, unités, types et invariants.

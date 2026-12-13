@@ -55,7 +55,7 @@ Copier cette section pour chaque projet :
 | Date | Mise à jour | Sources / dépôts |
 |---|---|---|
 | 2026-11-08 | Création du dépôt privé et du catalogue initial des 41 dépôts; statut du fork `desktop-tutorial` à confirmer. | Profil GitHub et liste fournie dans la conversation |
-| 2026-12-13 | Relevé authentifié de 52 dépôts (51 publics, `desktop-tutorial` privé); arbres de 14 289 fichiers recensés et première cartographie mathématique créée. Le contenu de chaque fichier n’a pas tous été analysé sémantiquement. | Tous les dépôts NickelRamQc94; fichiers mathématiques et sources cités dans `INVENTAIRE-MATHS-ET-UNITES.md` |
+| 2026-12-13 | Relevé authentifié de 52 dépôts (51 publics, `desktop-tutorial` privé); arbres de 14 292 fichiers recensés et première cartographie mathématique créée. Le contenu de chaque fichier n’a pas tous été analysé sémantiquement. | Tous les dépôts NickelRamQc94; fichiers mathématiques et sources cités dans `INVENTAIRE-MATHS-ET-UNITES.md` |
 
 ## Règle de mise à jour
 

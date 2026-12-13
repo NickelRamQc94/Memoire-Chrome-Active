@@ -76,3 +76,29 @@ Pour le score proposé de `REFERENCE-MEMOIRE-DYNAMIQUE.md` :
 ## 7. Cycle de vie conseillé
 
 Pour toute nouvelle formule : enregistrer la formule symbolique, définir chaque variable et unité, vérifier les dimensions, préciser les conditions d’application, calculer sur des données versionnées, ajouter un test de référence et publier l’incertitude/les limites. Pour tout changement de paramètre : conserver l’ancienne valeur, la provenance, la date et l’effet mesuré sur les métriques.
+
+## 8. Familles mathématiques utiles à la mémoire
+
+Ces familles sont des outils possibles, pas des lois à appliquer toutes au score de rappel.
+
+### Fibonacci — expansion contrôlée
+
+\[
+F_0=0,\quad F_1=1,\quad F_n=F_{n-1}+F_{n-2}.
+\]
+
+Les tailles `1,2,3,5,8,…` peuvent ouvrir graduellement le nombre de candidats ou l’intervalle entre révisions. Ajouter une limite et mesurer le rappel/la latence; la suite ne prouve pas qu’un échéancier Fibonacci est optimal.
+
+### Bernoulli — événement binaire et probabilité
+
+Un feedback `x∈{0,1}` est une observation binaire; avec un prior `Beta(a,b)`, la moyenne après `s` succès et `f` échecs est `(a+s)/(a+b+s+f)`. Conserver l’incertitude et le sens exact de « succès ». L’utilité déclarée d’un résultat n’est pas sa véracité.
+
+L’équation de Bernoulli des fluides `p+ρv²/2+ρgh=constante` est dimensionnellement homogène en pression (Pa), sous les hypothèses d’écoulement stationnaire, incompressible et non visqueux le long d’une ligne de courant. Les nombres de Bernoulli `Bₙ` proviennent de `x/(eˣ−1)=ΣBₙxⁿ/n!`; ils concernent les sommes et développements analytiques. Ces deux objets appartiennent à la connaissance de domaine et non au score mémoire générique.
+
+### Kaluza–Klein — métrique et dimensions
+
+Une écriture courante est `ds²=g_μν dx^μ dx^ν + φ²(dy+κA_μdx^μ)²`. Toute utilisation doit enregistrer signature, dimension, conventions, unités des coordonnées et hypothèses. Le fait qu’une formule apparaisse dans une note de projet ne valide pas une géométrie physique du système ACM.
+
+### Précision décimale
+
+Si l’utilisateur demande 25 chiffres après la virgule, utiliser des décimaux/rationnels exacts lorsque possible, une précision interne avec chiffres de garde et un arrondi d’affichage documenté (par défaut proposé : `ROUND_HALF_EVEN`). Entrer un décimal depuis sa chaîne, pas depuis un `float`. Garder séparés : précision numérique, précision de mesure et précision d’affichage. Pour les opérations courantes de recherche/rang, ne pas payer le coût de 25 décimales sans gain démontré.
