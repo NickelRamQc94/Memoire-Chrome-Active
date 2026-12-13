@@ -17,8 +17,8 @@ Ce fichier est le carnet évolutif du cloud personnel. Il conserve des repères 
 - Identifiant GitHub : `NickelRamQc94`.
 - Nom d’usage fourni : Nickel David Grenier.
 - Nom donné à ce concept de mémoire/cloud : **Cerveau Quar-Parti** / **Mémoire Chrome Active**.
-- Périmètre GitHub annoncé : 41 dépôts, forks inclus.
-- Catalogue correspondant : [`CATALOGUE-41-DEPOTS.md`](CATALOGUE-41-DEPOTS.md).
+- Périmètre GitHub observé le 2026-12-13 : **51 dépôts accessibles**, dont 50 publics et 1 privé; l’inventaire des mathématiques est [`INVENTAIRE-MATHS-ET-UNITES.md`](INVENTAIRE-MATHS-ET-UNITES.md).
+- [`CATALOGUE-41-DEPOTS.md`](CATALOGUE-41-DEPOTS.md) est un instantané antérieur de 41 dépôts; il n’est plus l’inventaire courant.
 
 Ces éléments sont des informations de profil/contextuelles fournies par le propriétaire, pas des identités ou propriétés techniques validées par ce dépôt.
 
@@ -26,7 +26,9 @@ Ces éléments sont des informations de profil/contextuelles fournies par le pro
 
 | Domaine | État | Fichier ou source |
 |---|---|---|
-| Dépôts GitHub (41, forks inclus) | Catalogué | `CATALOGUE-41-DEPOTS.md` |
+| Dépôts GitHub (51 accessibles au 2026-12-13) | Arbres de fichiers relevés; contenu mathématique partiellement cartographié | `INVENTAIRE-MATHS-ET-UNITES.md` |
+| Formules et unités | Cartographie initiale; validation dimensionnelle à faire | `CONTRATS-DONNEES-MATHEMATIQUES.md` |
+| Mémoire active/dynamique | Prototype local ACM observé; score temporel proposé, non déployé | `REFERENCE-MEMOIRE-DYNAMIQUE.md`, `acm_bridge.py`, `acm_moexiz_retroact.py` |
 | Hugging Face | Liens mentionnés; accès et contenus à confirmer | À compléter avec URLs et statut public/privé |
 | Google Drive / Docs | Liens mentionnés; accès et contenus à confirmer | À compléter avec URLs partageables sûres |
 | Projets et notes d’ingénierie | À organiser | Créer une note par projet avec sources |
@@ -53,6 +55,7 @@ Copier cette section pour chaque projet :
 | Date | Mise à jour | Sources / dépôts |
 |---|---|---|
 | 2026-11-08 | Création du dépôt privé et du catalogue initial des 41 dépôts; statut du fork `desktop-tutorial` à confirmer. | Profil GitHub et liste fournie dans la conversation |
+| 2026-12-13 | Relevé authentifié de 51 dépôts (50 publics, `desktop-tutorial` privé); arbres de 14 289 fichiers recensés et première cartographie mathématique créée. Le contenu de chaque fichier n’a pas tous été analysé sémantiquement. | Tous les dépôts NickelRamQc94; fichiers mathématiques et sources cités dans `INVENTAIRE-MATHS-ET-UNITES.md` |
 
 ## Règle de mise à jour
 
