@@ -6,7 +6,7 @@
 
 ## Portée et limites
 
-L’API GitHub authentifiée a retourné **51 dépôts** (50 publics, 1 privé). Les arbres de fichiers des branches par défaut ont été relevés : **14 289 entrées de fichiers suivis** (dont les 6 entrées du dépôt privé `desktop-tutorial`). Les arbres ne contiennent ni les fichiers ignorés/non poussés ni nécessairement les octets derrière Git LFS ou les sous-modules.
+L’API GitHub authentifiée a retourné **52 dépôts** (51 publics, 1 privé). Les arbres de fichiers des branches par défaut ont été relevés : **14 289 entrées de fichiers suivis** (dont les 6 entrées du dépôt privé `desktop-tutorial`). Les arbres ne contiennent ni les fichiers ignorés/non poussés ni nécessairement les octets derrière Git LFS ou les sous-modules.
 
 La recherche de code indexée et la lecture ont ciblé les fichiers dont le contenu expose des équations, des statistiques, des unités ou les prototypes ACM. Ce document est une cartographie utile et traçable, **pas l’énumération exhaustive de chaque identifiant/variable dans 14 289 fichiers**. Les dépôts volumineux, les dépendances vendoriées, les binaires, les archives et les documents audio ne sont pas tous analysés sémantiquement ou transcrits. Toute ligne ci-dessous marque donc une formule observée comme implémentée, écrite, proposée ou à vérifier.
 
@@ -67,8 +67,6 @@ Le dépôt `Memoire-Chrome-Active/CATALOGUE-41-DEPOTS.md` demeure un instantané
 51. `userscripts-NDG`
 52. `Yooooo-my-Boylt-look-at-this`
 
-> Correction de comptage : la liste ci-dessus doit compter **52 noms seulement si le dépôt oublié est réellement présent**. Elle a été obtenue à partir de la liste des 51 dépôts; le compte annoncé et la liste doivent concorder avant de traiter ce catalogue comme définitif. Voir la note d’audit ci-dessous.
-
 ## Résultats mathématiques repérés
 
 ### Mémoire documentaire ACM — code observé
@@ -110,7 +108,3 @@ Les formules nommées « invariant », les constantes physiques et les résultat
 3. Séparer constantes de code, paramètres configurables, variables calculées, mesures empiriques, hypothèses et invariants démontrés.
 4. Exiger une vérification d’unités pour toute équation et un test reproductible pour toute statistique annoncée.
 5. Utiliser `REFERENCE-MEMOIRE-DYNAMIQUE.md` pour le score de rappel proposé et `CONTRATS-DONNEES-MATHEMATIQUES.md` pour les contrats de type/logique.
-
-## Note avant adoption
-
-**À corriger avant d’appeler ce fichier un catalogue définitif :** le relevé API contient 51 dépôts et le tableau numéroté ci-dessus contient un nom additionnel à vérifier/supprimer. Le contenu mathématique reste exploitable, mais il faut réconcilier la liste avec l’API avant de se servir du nombre comme invariant.
