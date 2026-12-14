@@ -8,6 +8,32 @@ Ce registre sépare une invention poétique d'une attestation lexicale ou d'une 
 
 > « Il veir (👁️) qu'un ver (🐛) vert (🟢) va vers (🧭) le vair (🐿️) vaire (🛡️) du verre (🥛) de verre (🧱) ; veire (🗣️), c'est le veir (⚖️) écrit en vers (📝) ! »
 
+## Variante étendue fournie
+
+> « Il veir (👁️) qu’un ver (🐛) vers de gris (🧭➔🪙) couvert par un couvert de vert de gris va vers (🧭) le vair (🐿️) vaire (🛡️) du verre (🥛) vert (🟢) de verre (🧱) ; veire (🗣️), c’est le veir (⚖️) écrit en vers (📝)
+ hahahahahah 🤣🤣
+
+Cette forme est conservée comme création verbale exacte. Elle superpose les
+graphies `ver`, `vers`, `vert`, `verre`, `vair`, `vaire`, `veir` et `veire`,
+avec les expressions `vers de gris`, `couvert par un couvert` et
+`vert-de-gris`.
+
+## Expressions composées
+
+| Expression | Lecture poétique | Statut |
+|---|---|---|
+| vers de gris | direction vers une teinte grise; jeu possible sur ver/vers/vert | création poétique |
+| couvert de vert-de-gris | recouvert par une patine verdâtre-gris; jeu sur couvert/couverture | expression à vérifier selon l'usage |
+| couvert par un couvert | répétition homophonique couvert/couvert | jeu poétique |
+| vert-de-gris | corrosion verte d'origine cuivrique | expression technique distincte |
+| verre vert | verre coloré en vert | composition française régulière |
+| verre de verre | matériau de verre présenté sous forme de récipient | tautologie poétique |
+
+Le terme `vert-de-gris` désigne une patine verte de corrosion sur le cuivre
+et ses alliages. Ici, son emploi dans « couvert par un couvert de vert de gris »
+doit être lu comme un calembour avant tout; il ne prouve pas une relation
+chimique, métallurgique ou technique avec le reste du texte.
+
 La forme est donnée par Nickel. Elle doit être conservée telle quelle avant toute normalisation.
 
 ## Famille principale à étendre
