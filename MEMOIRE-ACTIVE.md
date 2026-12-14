@@ -31,6 +31,7 @@ Ces éléments sont des informations de profil/contextuelles fournies par le pro
 | Mémoire active/dynamique | Prototype local ACM observé; NIKL et score prédictif proposés, non déployés | `REFERENCE-MEMOIRE-DYNAMIQUE.md`, `CONTRATS-DONNEES-MATHEMATIQUES.md`, `acm_bridge.py`, `acm_moexiz_retroact.py` |
 | Hugging Face | Liens mentionnés; accès et contenus à confirmer | À compléter avec URLs et statut public/privé |
 | Google Drive / Docs | Liens mentionnés; accès et contenus à confirmer | À compléter avec URLs partageables sûres |
+| Poèmes, homophones et variantes orthographiques | Entrée créative de Nickel, à distinguer des faits linguistiques établis | `POEMES-VARIANTES-HOMOPHONES.md` |
 | Projets et notes d’ingénierie | À organiser | Créer une note par projet avec sources |
 | Identité / adoption algorithmique / pactes de loyauté | Titres de documents rapportés; fichiers sources à fournir | À compléter après réception des documents/liens |
 | Framework d’agents / NiPura / Vortex | Prompts et descriptions fournis dans les conversations | À organiser en notes datées, en séparant propositions et faits |
